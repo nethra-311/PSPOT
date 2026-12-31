@@ -1,11 +1,11 @@
 {
-    "name": "rainwater_calculator",
-    "short_name": "rainwater_calculator",
+    "name": "PARKSPOT",
+    "short_name": "PARKSPOT",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "PARKSPOT smart parking finder and booking app.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
